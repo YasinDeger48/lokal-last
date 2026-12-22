@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "spec": "example.spec.ts",
+  "tests": {
+    "testq": {
+      "title": "testq",
+      "describePath": [],
+      "recordedAt": "2026-11-23T00:27:01.425Z",
+      "baseURL": null,
+      "steps": [
+        {
+          "id": "step-1795393553050-mmkx4n",
+          "title": "Navigate",
+          "code": "await page.goto('https://playwright.dev/');",
+          "category": "navigation",
+          "pageAlias": "page",
+          "detail": "https://playwright.dev/",
+          "fingerprint": null
+        },
+        {
+          "id": "step-1795393554961-krru64",
+          "title": "Click",
+          "code": "await page.getByRole('link', { name: 'Get started', exact: true }).click();",
+          "category": "action",
+          "pageAlias": "page",
+          "detail": null,
+          "fingerprint": {
+            "tag": "a",
+            "text": "Get started",
+            "attributes": {
+              "href": "/docs/intro"
+            },
+            "context": {
+              "heading": "Playwright enables reliable web automation for testing, scri"
+            },
+            "locators": [
+              {
+                "locator": "getByRole('link', { name: 'Get started' })",
+                "kind": "role",
+                "score": 80,
+                "unique": true
+              },
+              {
+                "locator": "locator('a[href=\"/docs/intro\"]').filter({ hasText: 'Get started' })",
+                "kind": "attribute",
+                "score": 70,
+                "unique": true
+              },
+              {
+                "locator": "getByText('Get started', { exact: true })",
+                "kind": "text",
+                "score": 45,
+                "unique": null
+              },
+              {
+                "locator": "locator('a[href=\"/docs/intro\"]')",
+                "kind": "attribute",
+                "score": 0,
+                "unique": false
+              }
+            ],
+            "source": "action"
+          }
+        },
+        {
+          "id": "step-1795393557207-16x4ny",
+          "title": "Click",
+          "code": "await page.getByRole('link', { name: 'How to install Playwright', exact: true }).click();",
+          "category": "action",
+          "pageAlias": "page",
+          "detail": null,
+          "fingerprint": {
+            "tag": "a",
+            "text": "How to install Playwright",
+            "attributes": {
+              "href": "/docs/intro#installing-playwright"
+            },
+            "context": {
+              "heading": "Introduction​"
+            },
+            "locators": [
+              {
+                "locator": "getByRole('link', { name: 'How to install Playwright' })",
+                "kind": "role",
+                "score": 80,
+                "unique": true
+              },
+              {
+                "locator": "locator('a[href=\"/docs/intro#installing-playwright\"]')",
+                "kind": "attribute",
+                "score": 70,
+                "unique": true
+              },
+              {
+                "locator": "getByText('How to install Playwright', { exact: true })",
+                "kind": "text",
+                "score": 45,
+                "unique": null
+              }
+            ],
+            "source": "action"
+          }
+        },
+        {
+          "id": "assert-1795393561140-46ty91",
+          "title": "Assert text",
+          "code": "await expect(page.getByText('init playwright@latest', { exact: true })).toHaveText('init playwright@latest');",
+          "category": "assertion",
+          "pageAlias": "page",
+          "detail": "init playwright@latest",
+          "fingerprint": {
+            "tag": "span",
+            "text": "init playwright@latest",
+            "attributes": {},
+            "context": {
+              "heading": "Using npm, yarn or pnpm​"
+            },
+            "locators": [
+              {
+                "locator": "getByText('init playwright@latest')",
+                "kind": "text",
+                "score": 45,
+                "unique": true
+              },
+              {
+                "locator": "getByText('init playwright@latest', { exact: true })",
+                "kind": "text",
+                "score": 45,
+                "unique": true
+              }
+            ],
+            "source": "live"
+          }
+        },
+        {
+          "id": "step-1795393615879-ptr3w7",
+          "title": "Click",
+          "code": "await page.getByRole('link', { name: 'Agents', exact: true }).click();",
+          "category": "action",
+          "pageAlias": "page",
+          "detail": null,
+          "fingerprint": {
+            "tag": "a",
+            "text": "Agents",
+            "attributes": {
+              "href": "/docs/test-agents"
+            },
+            "context": {},
+            "locators": [
+              {
+                "locator": "getByRole('link', { name: 'Agents' })",
+                "kind": "role",
+                "score": 80,
+                "unique": true
+              },
+              {
+                "locator": "locator('a[href=\"/docs/test-agents\"]')",
+                "kind": "attribute",
+                "score": 70,
+                "unique": true
+              }
+            ],
+            "source": "action"
+          }
+        },
+        {
+          "id": "assert-1795393620213-oy3shm",
+          "title": "Assert text",
+          "code": "await expect(page.getByRole('heading', { name: 'Playwright Test Agents', exact: true })).toHaveText('Playwright Test Agents');",
+          "category": "assertion",
+          "pageAlias": "page",
+          "detail": "Playwright Test Agents",
+          "fingerprint": {
+            "tag": "h1",
+            "text": "Playwright Test Agents",
+            "attributes": {},
+            "context": {},
+            "locators": [
+              {
+                "locator": "getByRole('heading', { name: 'Playwright Test Agents' })",
+                "kind": "role",
+                "score": 80,
+                "unique": true
+              },
+              {
+                "locator": "getByText('Playwright Test Agents', { exact: true })",
+                "kind": "text",
+                "score": 45,
+                "unique": true
+              }
+            ],
+            "source": "live"
+          }
+        }
+      ]
+    }
+  },
+  "specHash": "2b175389100a44ebdde6e2b97421909bfa9099797433582d8ee43fc250c1589e"
+}
